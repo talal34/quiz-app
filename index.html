@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naeem's Online Quiz Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="start-menu" class="quiz-container" style="text-align: center;">
+        <h2 class="topic-heading" style="margin-bottom: 20px; font-size: 24px;">Naeem's Online Quiz</h2>
+        <p class="question-text" style="font-size: 18px; margin-bottom: 30px;">Select which part of the quiz you want to attempt:</p>
+        
+        <div class="options-container">
+            <button class="option-btn" onclick="startQuiz(1)">🎯 Part 1 (First 25%)</button>
+            <button class="option-btn" onclick="startQuiz(2)">🚀 Part 2 (25% to 50%)</button>
+            <button class="option-btn" onclick="startQuiz(3)">🔥 Part 3 (50% to 75%)</button>
+            <button class="option-btn" onclick="startQuiz(4)">🏆 Part 4 (Last 25%)</button>
+        </div>
+    </div>
+
+    <div id="quiz-ui" class="quiz-container" style="display: none;">
+        <div class="header">
+            <h2 id="topic" class="topic-heading">Topic Name</h2>
+            <div class="timer-box">
+                ⏱ Time: <span id="time">45</span>s
+            </div>
+        </div>
+        
+        <div class="question-section">
+            <h3 id="question" class="question-text">Question goes here?</h3>
+        </div>
+
+        <div id="options" class="options-container">
+            </div>
+
+        <div class="footer">
+            <div id="feedback" class="feedback-text"></div>
+            <button id="next-btn" class="btn-next" style="display: none;">Next Question ➔</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

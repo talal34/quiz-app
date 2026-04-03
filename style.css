@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 15px; 
+    box-sizing: border-box;
+}
+
+.quiz-container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 550px; /* سائز تھوڑا چھوٹا کر دیا گیا ہے */
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(50, 50, 93, 0.1), 0 5px 15px rgba(0, 0, 0, 0.07);
+    padding: 30px;
+    box-sizing: border-box;
+    position: relative;
+    overflow: hidden;
+}
+
+.quiz-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(90deg, #1a73e8, #4285f4);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #f1f3f4;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+.topic-heading {
+    margin: 0;
+    color: #1a73e8;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.timer-box {
+    background: #fff0f0;
+    color: #d32f2f;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 14px;
+    border: 1px solid #ffcdd2;
+}
+
+.question-text {
+    font-size: 20px;
+    color: #202124;
+    margin-bottom: 25px;
+    line-height: 1.5;
+    font-weight: 600;
+}
+
+.options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.option-btn {
+    background: #ffffff;
+    border: 2px solid #e8eaed;
+    border-radius: 10px;
+    padding: 14px 18px;
+    font-size: 15px;
+    font-family: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: #3c4043;
+    font-weight: 400;
+}
+
+.option-btn:hover {
+    background: #f8f9fa;
+    border-color: #1a73e8;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(26, 115, 232, 0.1);
+}
+
+.option-btn.correct {
+    background: #f1f8f3 !important;
+    border-color: #34a853 !important;
+    color: #0d652d !important;
+}
+
+.option-btn.wrong {
+    background: #fce8e6 !important;
+    border-color: #ea4335 !important;
+    color: #b31412 !important;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+    min-height: 45px;
+}
+
+.feedback-text {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.btn-next {
+    background: linear-gradient(90deg, #1a73e8, #4285f4);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-next:hover {
+    background: linear-gradient(90deg, #1557b0, #1a73e8);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(26, 115, 232, 0.3);
+}
+
+/* 📱 موبائل اسکرینز کے لیے ریسپانسیو ڈیزائن 📱 */
+@media (max-width: 480px) {
+    .quiz-container {
+        padding: 20px;
+        border-radius: 12px;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .topic-heading {
+        font-size: 14px;
+    }
+
+    .question-text {
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+
+    .option-btn {
+        padding: 12px 15px;
+        font-size: 14px;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 15px;
+        align-items: stretch;
+        text-align: center;
+    }
+
+    .btn-next {
+        width: 100%; /* موبائل پر بٹن پوری چوڑائی میں آئے گا */
+        padding: 14px;
+    }
+}
